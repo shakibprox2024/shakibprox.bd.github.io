@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Md Shakib Mia | Design, Video and Digital Marketing</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:#fff;color:#111;line-height:1.6}
+.topbar{position:fixed;top:0;left:0;right:0;height:70px;background:#fff;border-bottom:3px solid #38bdf8;display:flex;align-items:center;justify-content:space-between;padding:0 4%;z-index:50}
+.me{display:flex;align-items:center;gap:12px}
+.me img{width:50px;height:50px;border-radius:50%;object-fit:cover;border:3px solid #38bdf8;background:#ddd}
+.me b{font-size:17px}
+.hirebtn{background:#111;color:#fff;padding:11px 24px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:15px;border:2px solid #38bdf8}
+.hirebtn:hover{background:#38bdf8;color:#111}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:110px 6% 60px;color:#fff;background:linear-gradient(135deg,#0b0b0bee,#0b0b0bcc),repeating-linear-gradient(45deg,#111 0 20px,#161616 20px 40px)}
+.hero-box{max-width:760px}
+.hero .bigphoto{width:170px;height:170px;border-radius:50%;object-fit:cover;border:5px solid #38bdf8;background:#333;margin-bottom:20px;animation:drop 1.2s ease}
+@keyframes drop{0%{transform:translateY(-300px);opacity:0}60%{transform:translateY(15px);opacity:1}100%{transform:translateY(0)}}
+.avail{list-style:none;margin-bottom:14px}
+.avail li{display:inline-block;color:#38bdf8;font-weight:bold;font-size:17px}
+.avail li:before{content:"\2022  ";font-size:26px;vertical-align:middle}
+.hero h1{font-size:46px;margin-bottom:12px}
+.hero h1 span{color:#38bdf8}
+.hero p{font-size:19px;color:#d4d4d4;margin-bottom:28px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:28px}
+.chips span{border:1px solid #38bdf8;color:#38bdf8;padding:6px 16px;border-radius:20px;font-size:14px}
+.btn{display:inline-block;background:#38bdf8;color:#111;padding:13px 30px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:16px}
+.btn:hover{background:#7dd3fc}
+section{padding:80px 7%}
+section.dark{background:#111;color:#fff}
+section.light{background:#fff;color:#111}
+section.soft{background:#f0f9ff;color:#111}
+.title{text-align:center;font-size:34px;margin-bottom:12px}
+.title span{color:#38bdf8}
+.sub{text-align:center;color:#777;max-width:650px;margin:0 auto 40px}
+section.dark .sub{color:#aaa}
+.about{max-width:850px;margin:0 auto;text-align:center;font-size:18px}
+.about p{margin-bottom:16px}
+.points{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:34px}
+.point{background:#fff;border-left:5px solid #38bdf8;padding:18px;border-radius:10px;box-shadow:0 4px 14px #0001;text-align:left}
+.point b{display:block;margin-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.work-card{background:#1c1c1c;border-radius:14px;overflow:hidden}
+.work-card img{width:100%;height:210px;object-fit:cover;background:#333;display:block}
+.work-card p{padding:14px;text-align:center;color:#fff}
+.team{text-align:center;margin-top:34px;color:#aaa}
+.group{margin-bottom:46px}
+.group h3{font-size:25px;margin-bottom:6px;border-bottom:3px solid #38bdf8;display:inline-block;padding-bottom:4px}
+.group .tags{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px}
+.tag{background:#111;color:#fff;border:2px solid #38bdf8;padding:10px 20px;border-radius:30px;cursor:pointer;font-size:15px}
+.tag:hover,.tag.on{background:#38bdf8;color:#111}
+.preview{display:none;margin-top:18px;background:#fff;border:2px dashed #38bdf8;border-radius:14px;padding:18px;text-align:center}
+.preview.show{display:block}
+.preview img{max-width:100%;max-height:340px;border-radius:10px;background:#ddd}
+.preview p{margin-top:10px;color:#555}
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.review{background:#1c1c1c;padding:24px;border-radius:14px;border-top:4px solid #38bdf8}
+.review p{color:#bbb;font-style:italic;margin-bottom:12px}
+.review h4{color:#38bdf8}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.why div{background:#fff;padding:24px;border-radius:14px;box-shadow:0 4px 14px #0001;text-align:center;border-bottom:4px solid #38bdf8}
+.why h3{margin-bottom:8px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:10px}
+.step{background:#1c1c1c;padding:22px;border-radius:14px;text-align:center}
+.step i{display:block;font-style:normal;font-size:30px;color:#38bdf8;font-weight:bold}
+#hire{background:#111;color:#fff;text-align:center}
+.contact-row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:26px 0}
+.cal{max-width:900px;margin:30px auto 0;background:#fff;border-radius:14px;overflow:hidden}
+.cal iframe{width:100%;height:650px;border:0}
+.address{margin-top:30px;color:#aaa;font-size:17px}
+footer{text-align:center;padding:22px;background:#000;color:#777;font-size:14px}
+@media(max-width:600px){.hero h1{font-size:32px}.me b{display:none}}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+<div class="me">
+<!-- Replace photo.jpg with your own photo file -->
+<img src="photo.jpg" alt="Md Shakib Mia">
+<b>Md Shakib Mia</b>
+</div>
+<a class="hirebtn" href="#hire">Hire Me</a>
+</div>
+
+<div class="hero">
+<div class="hero-box">
+<img class="bigphoto" src="photo.jpg" alt="Md Shakib Mia">
+<ul class="avail"><li>Available for new projects</li></ul>
+<h1>Md <span>Shakib</span> Mia</h1>
+<p>We help brands grow with powerful design, engaging video and smart digital marketing.</p>
+<div class="chips"><span>Graphic Design</span><span>Video Editing</span><span>Digital Marketing</span></div>
+<a class="btn" href="#hire">Start Your Project</a>
+</div>
+</div>
+
+<section class="light" id="about">
+<h2 class="title">About <span>Us</span></h2>
+<div class="about">
+<p>I am Md Shakib Mia, a graphic designer from Bangladesh. I lead a creative team of designers, video editors and digital marketers who work together to bring your ideas to life.</p>
+<p>We offer graphic design, video editing and digital marketing services for businesses of every size, from small online shops to growing brands.</p>
+</div>
+<div class="points">
+<div class="point"><b>On-time delivery</b>We deliver every project within the agreed delivery time.</div>
+<div class="point"><b>Affordable prices</b>Our service prices are low, so small businesses can afford quality work.</div>
+<div class="point"><b>A full team behind you</b>Many skilled team members work on your project, not just one person.</div>
+</div>
+</section>
+
+<section class="dark" id="work">
+<h2 class="title">Our Recent <span>Work</span></h2>
+<p class="sub">A look at the projects our team has designed and delivered.</p>
+<div class="grid">
+<!-- Replace work1.jpg to work6.jpg with your own design images -->
+<div class="work-card"><img src="work1.jpg" alt="T-shirt design"><p>T-Shirt Design</p></div>
+<div class="work-card"><img src="work2.jpg" alt="Logo design"><p>Logo Design</p></div>
+<div class="work-card"><img src="work3.jpg" alt="Social media post"><p>Social Media Post</p></div>
+<div class="work-card"><img src="work4.jpg" alt="Poster design"><p>Poster Design</p></div>
+<div class="work-card"><img src="work5.jpg" alt="Flyer design"><p>Flyer Design</p></div>
+<div class="work-card"><img src="work6.jpg" alt="Packaging design"><p>Packaging Design</p></div>
+</div>
+<p class="team">Done with a growing team of designers, editors and marketers.</p>
+<p style="text-align:center;margin-top:26px"><a class="btn" href="https://www.behance.net/" target="_blank">See More on Behance</a></p>
+</section>
+
+<section class="soft" id="services">
+<h2 class="title">Our <span>Services</span></h2>
+<p class="sub">Tap any service to see a sample of that work.</p>
+
+<div class="group">
+<h3>Graphic Design</h3>
+<div class="tags">
+<button class="tag" onclick="show(this,'p1')">Post Design</button>
+<button class="tag" onclick="show(this,'p2')">Flyer Design</button>
+<button class="tag" onclick="show(this,'p3')">Logo Design</button>
+<button class="tag" onclick="show(this,'p4')">Brand Identity</button>
+<button class="tag" onclick="show(this,'p5')">Poster and Banner Design</button>
+<button class="tag" onclick="show(this,'p6')">Packaging and Label Design</button>
+<button class="tag" onclick="show(this,'p7')">T-Shirt Design</button>
+</div>
+</div>
+
+<div class="group">
+<h3>Digital Marketing</h3>
+<div class="tags">
+<button class="tag" onclick="show(this,'p8')">Facebook and Instagram Ads</button>
+<button class="tag" onclick="show(this,'p9')">Social Media Management</button>
+<button class="tag" onclick="show(this,'p10')">Page Setup and Growth</button>
+<button class="tag" onclick="show(this,'p11')">Content Planning</button>
+<button class="tag" onclick="show(this,'p12')">Ad Campaign Strategy</button>
+</div>
+</div>
+
+<div class="group">
+<h3>Video Editing</h3>
+<div class="tags">
+<button class="tag" onclick="show(this,'p13')">Reels and Short Videos</button>
+<button class="tag" onclick="show(this,'p14')">Promo and Ad Videos</button>
+<button class="tag" onclick="show(this,'p15')">YouTube Video Editing</button>
+<button class="tag" onclick="show(this,'p16')">Motion Graphics</button>
+</div>
+</div>
+
+<div class="preview" id="preview">
+<img id="pimg" src="" alt="Sample">
+<p id="ptxt"></p>
+</div>
+</section>
+
+<section class="light" id="why">
+<h2 class="title">How We <span>Work</span></h2>
+<div class="steps">
+<div class="step"><i>1</i><b>Talk</b><p>We understand what you need.</p></div>
+<div class="step"><i>2</i><b>Design</b><p>Our team creates your work.</p></div>
+<div class="step"><i>3</i><b>Feedback</b><p>You review and we improve.</p></div>
+<div class="step"><i>4</i><b>Delivery</b><p>We deliver on time.</p></div>
+</div>
+</section>
+
+<section class="dark" id="reviews">
+<h2 class="title">Client <span>Reviews</span></h2>
+<p class="sub">What our clients say about working with us.</p>
+<div class="reviews">
+<!-- Replace these with REAL reviews after you finish your first jobs -->
+<div class="review"><p>"Your first real client review will appear here."</p><h4>Client Name</h4></div>
+<div class="review"><p>"Your second real client review will appear here."</p><h4>Client Name</h4></div>
+<div class="review"><p>"Your third real client review will appear here."</p><h4>Client Name</h4></div>
+</div>
+</section>
+
+<section id="hire">
+<h2 class="title">Hire <span>Me</span></h2>
+<p class="sub">Tell me about your project. Book a meeting, message me or send an email.</p>
+<div class="contact-row">
+<!-- Replace 8801XXXXXXXXX with your WhatsApp number, country code first, no plus sign -->
+<a class="btn" href="https://wa.me/8801XXXXXXXXX" target="_blank">WhatsApp</a>
+<a class="btn" href="mailto:youremail@gmail.com">Email</a>
+<a class="btn" href="tel:+8801XXXXXXXXX">Call</a>
+</div>
+<p>Email: youremail@gmail.com</p>
+<p>WhatsApp: +8801XXXXXXXXX</p>
+
+<h3 style="margin-top:40px">Book a Meeting</h3>
+<div class="cal">
+<!-- Replace the link below with your own Calendly link. Calendly emails you when someone books. -->
+<iframe src="https://calendly.com/your-name" title="Meeting Booking"></iframe>
+</div>
+
+<p class="address">Address: Bangladesh</p>
+</section>
+
+<footer>&copy; 2026 Md Shakib Mia. All rights reserved.</footer>
+
+<script>
+var samples={
+p1:['post.jpg','Social media post design sample'],
+p2:['flyer.jpg','Flyer design sample'],
+p3:['logo.jpg','Logo design sample'],
+p4:['brand.jpg','Brand identity sample: logo, colors, business card, letterhead'],
+p5:['poster.jpg','Poster and banner design sample'],
+p6:['packaging.jpg','Packaging and label design sample'],
+p7:['tshirt.jpg','T-shirt design sample'],
+p8:['ads.jpg','Facebook and Instagram ad sample'],
+p9:['smm.jpg','Social media management sample'],
+p10:['page.jpg','Page setup and growth sample'],
+p11:['content.jpg','Content plan sample'],
+p12:['campaign.jpg','Ad campaign sample'],
+p13:['reels.jpg','Reels and short video sample'],
+p14:['promo.jpg','Promo video sample'],
+p15:['youtube.jpg','YouTube editing sample'],
+p16:['motion.jpg','Motion graphics sample']
+};
+function show(btn,id){
+var tags=document.querySelectorAll('.tag');
+for(var i=0;i<tags.length;i++){tags[i].classList.remove('on')}
+btn.classList.add('on');
+document.getElementById('pimg').src=samples[id][0];
+document.getElementById('ptxt').innerText=samples[id][1];
+document.getElementById('preview').classList.add('show');
+document.getElementById('preview').scrollIntoView({behavior:'smooth',block:'center'});
+}
+</script>
+
+</body>
+</html>
